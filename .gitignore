@@ -1,0 +1,45 @@
+# Ignore fichiers système
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.DS_Store
+Thumbs.db
+
+# Environnement virtuel
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Données volumineuses (générées par le script)
+data/raw/
+data/processed/*.parquet
+!data/processed/.gitkeep
+
+# Modèles entraînés
+models/*.pth
+models/*.pkl
+!models/.gitkeep
+
+# Logs d'entraînement
+logs/
+*.log
+wandb/
+
+# Résultats expérimentaux
+results/raw/
+!results/.gitkeep
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Secrets (ne jamais committer)
+secrets.yaml
+*.key
+*.pem

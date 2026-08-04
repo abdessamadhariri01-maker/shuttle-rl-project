@@ -1,0 +1,9 @@
+stop_id,stop_name,stop_type,latitude,longitude
+FP,Faculte Polydisciplinaire (Mghila),faculty,32.375551,-6.319769
+FST,Faculte des Sciences et Techniques (Mghila),faculty,32.378904,-6.322334
+EST,Ecole Superieure de Technologie (Mghila),faculty,32.375625,-6.31664
+ENCG,ENCG Beni Mellal (Mghila),faculty,32.373431,-6.316085
+RA,Residence Universitaire A (Mghila),residence,32.373205,-6.317161
+RB,Residence Universitaire B (Mghila),residence,32.369809,-6.315323
+GAR,Gare Routiere Beni Mellal,transit,32.3398,-6.3485
+CTR,Centre-ville Beni Mellal,transit,32.334053,-6.361233

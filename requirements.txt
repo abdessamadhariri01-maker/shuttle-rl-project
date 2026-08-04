@@ -1,0 +1,31 @@
+# Core ML / RL
+torch>=2.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+gymnasium>=0.29.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.13.0
+plotly>=5.18.0
+folium>=0.15.0
+
+# Dashboard
+streamlit>=1.32.0
+streamlit-folium>=0.18.0
+
+# Statistics
+scipy>=1.10.0
+
+# Security
+cryptography>=42.0.0
+scikit-learn>=1.4.0  # pour Isolation Forest
+
+# Utils
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# Jupyter (pour les notebooks)
+jupyter>=1.0.0
+ipykernel>=6.29.0

@@ -1,0 +1,2952 @@
+[
+  {
+    "trip_id": "TRIP_0000",
+    "date": "2026-03-23",
+    "shuttle_id": "NAV-02",
+    "episodes": [
+      {
+        "step": 0,
+        "time_slot": "08h00",
+        "state": {
+          "time_slot_idx": 0,
+          "current_stop": "RB",
+          "students_waiting": 36,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -38,
+        "next_state": {
+          "time_slot_idx": 1,
+          "current_stop": "RB",
+          "students_waiting": 41,
+          "weather": 1
+        }
+      },
+      {
+        "step": 1,
+        "time_slot": "08h30",
+        "state": {
+          "time_slot_idx": 1,
+          "current_stop": "RB",
+          "students_waiting": 23,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -25,
+        "next_state": {
+          "time_slot_idx": 2,
+          "current_stop": "GAR",
+          "students_waiting": 21,
+          "weather": 1
+        }
+      },
+      {
+        "step": 2,
+        "time_slot": "09h00",
+        "state": {
+          "time_slot_idx": 2,
+          "current_stop": "GAR",
+          "students_waiting": 6,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 2,
+        "next_state": {
+          "time_slot_idx": 3,
+          "current_stop": "CTR",
+          "students_waiting": 5,
+          "weather": 1
+        }
+      },
+      {
+        "step": 3,
+        "time_slot": "09h30",
+        "state": {
+          "time_slot_idx": 3,
+          "current_stop": "CTR",
+          "students_waiting": 13,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 5,
+        "next_state": {
+          "time_slot_idx": 4,
+          "current_stop": "FP",
+          "students_waiting": 16,
+          "weather": 0
+        }
+      },
+      {
+        "step": 4,
+        "time_slot": "10h00",
+        "state": {
+          "time_slot_idx": 4,
+          "current_stop": "FP",
+          "students_waiting": 33,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -35,
+        "next_state": {
+          "time_slot_idx": 5,
+          "current_stop": "FP",
+          "students_waiting": 30,
+          "weather": 1
+        }
+      },
+      {
+        "step": 5,
+        "time_slot": "10h30",
+        "state": {
+          "time_slot_idx": 5,
+          "current_stop": "FP",
+          "students_waiting": 13,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 5,
+        "next_state": {
+          "time_slot_idx": 6,
+          "current_stop": "FST",
+          "students_waiting": 17,
+          "weather": 0
+        }
+      },
+      {
+        "step": 6,
+        "time_slot": "11h00",
+        "state": {
+          "time_slot_idx": 6,
+          "current_stop": "FST",
+          "students_waiting": 36,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 32,
+        "next_state": {
+          "time_slot_idx": 7,
+          "current_stop": "EST",
+          "students_waiting": 41,
+          "weather": 1
+        }
+      },
+      {
+        "step": 7,
+        "time_slot": "11h30",
+        "state": {
+          "time_slot_idx": 7,
+          "current_stop": "EST",
+          "students_waiting": 12,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 6,
+        "next_state": {
+          "time_slot_idx": 8,
+          "current_stop": "ENCG",
+          "students_waiting": 13,
+          "weather": 1
+        }
+      },
+      {
+        "step": 8,
+        "time_slot": "12h00",
+        "state": {
+          "time_slot_idx": 8,
+          "current_stop": "ENCG",
+          "students_waiting": 8,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 0,
+        "next_state": {
+          "time_slot_idx": 9,
+          "current_stop": "RA",
+          "students_waiting": 8,
+          "weather": 0
+        }
+      },
+      {
+        "step": 9,
+        "time_slot": "12h30",
+        "state": {
+          "time_slot_idx": 9,
+          "current_stop": "RA",
+          "students_waiting": 4,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -6,
+        "next_state": {
+          "time_slot_idx": 10,
+          "current_stop": "RA",
+          "students_waiting": 0,
+          "weather": 0
+        }
+      },
+      {
+        "step": 10,
+        "time_slot": "13h00",
+        "state": {
+          "time_slot_idx": 10,
+          "current_stop": "RA",
+          "students_waiting": 21,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -23,
+        "next_state": {
+          "time_slot_idx": 11,
+          "current_stop": "FP",
+          "students_waiting": 21,
+          "weather": 1
+        }
+      },
+      {
+        "step": 11,
+        "time_slot": "13h30",
+        "state": {
+          "time_slot_idx": 11,
+          "current_stop": "FP",
+          "students_waiting": 9,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": -1,
+        "next_state": {
+          "time_slot_idx": 12,
+          "current_stop": "FST",
+          "students_waiting": 8,
+          "weather": 0
+        }
+      },
+      {
+        "step": 12,
+        "time_slot": "14h00",
+        "state": {
+          "time_slot_idx": 12,
+          "current_stop": "FST",
+          "students_waiting": 20,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 18,
+        "next_state": {
+          "time_slot_idx": 13,
+          "current_stop": "EST",
+          "students_waiting": 22,
+          "weather": 1
+        }
+      },
+      {
+        "step": 13,
+        "time_slot": "14h30",
+        "state": {
+          "time_slot_idx": 13,
+          "current_stop": "EST",
+          "students_waiting": 18,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -20,
+        "next_state": {
+          "time_slot_idx": 14,
+          "current_stop": "EST",
+          "students_waiting": 14,
+          "weather": 0
+        }
+      },
+      {
+        "step": 14,
+        "time_slot": "15h00",
+        "state": {
+          "time_slot_idx": 14,
+          "current_stop": "EST",
+          "students_waiting": 10,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -12,
+        "next_state": {
+          "time_slot_idx": 15,
+          "current_stop": "EST",
+          "students_waiting": 6,
+          "weather": 1
+        }
+      },
+      {
+        "step": 15,
+        "time_slot": "15h30",
+        "state": {
+          "time_slot_idx": 15,
+          "current_stop": "EST",
+          "students_waiting": 35,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 33,
+        "next_state": {
+          "time_slot_idx": 16,
+          "current_stop": "ENCG",
+          "students_waiting": 34,
+          "weather": 0
+        }
+      }
+    ]
+  },
+  {
+    "trip_id": "TRIP_0001",
+    "date": "2026-03-19",
+    "shuttle_id": "NAV-02",
+    "episodes": [
+      {
+        "step": 0,
+        "time_slot": "08h00",
+        "state": {
+          "time_slot_idx": 0,
+          "current_stop": "RB",
+          "students_waiting": 2,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -4,
+        "next_state": {
+          "time_slot_idx": 1,
+          "current_stop": "FST",
+          "students_waiting": 3,
+          "weather": 1
+        }
+      },
+      {
+        "step": 1,
+        "time_slot": "08h30",
+        "state": {
+          "time_slot_idx": 1,
+          "current_stop": "FST",
+          "students_waiting": 10,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 8,
+        "next_state": {
+          "time_slot_idx": 2,
+          "current_stop": "EST",
+          "students_waiting": 14,
+          "weather": 1
+        }
+      },
+      {
+        "step": 2,
+        "time_slot": "09h00",
+        "state": {
+          "time_slot_idx": 2,
+          "current_stop": "EST",
+          "students_waiting": 28,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -30,
+        "next_state": {
+          "time_slot_idx": 3,
+          "current_stop": "EST",
+          "students_waiting": 30,
+          "weather": 1
+        }
+      },
+      {
+        "step": 3,
+        "time_slot": "09h30",
+        "state": {
+          "time_slot_idx": 3,
+          "current_stop": "EST",
+          "students_waiting": 23,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -25,
+        "next_state": {
+          "time_slot_idx": 4,
+          "current_stop": "FST",
+          "students_waiting": 20,
+          "weather": 0
+        }
+      },
+      {
+        "step": 4,
+        "time_slot": "10h00",
+        "state": {
+          "time_slot_idx": 4,
+          "current_stop": "FST",
+          "students_waiting": 25,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -27,
+        "next_state": {
+          "time_slot_idx": 5,
+          "current_stop": "FST",
+          "students_waiting": 21,
+          "weather": 0
+        }
+      },
+      {
+        "step": 5,
+        "time_slot": "10h30",
+        "state": {
+          "time_slot_idx": 5,
+          "current_stop": "FST",
+          "students_waiting": 18,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -20,
+        "next_state": {
+          "time_slot_idx": 6,
+          "current_stop": "RB",
+          "students_waiting": 18,
+          "weather": 1
+        }
+      },
+      {
+        "step": 6,
+        "time_slot": "11h00",
+        "state": {
+          "time_slot_idx": 6,
+          "current_stop": "RB",
+          "students_waiting": 37,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 31,
+        "next_state": {
+          "time_slot_idx": 7,
+          "current_stop": "GAR",
+          "students_waiting": 34,
+          "weather": 1
+        }
+      },
+      {
+        "step": 7,
+        "time_slot": "11h30",
+        "state": {
+          "time_slot_idx": 7,
+          "current_stop": "GAR",
+          "students_waiting": 32,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -34,
+        "next_state": {
+          "time_slot_idx": 8,
+          "current_stop": "ENCG",
+          "students_waiting": 35,
+          "weather": 0
+        }
+      },
+      {
+        "step": 8,
+        "time_slot": "12h00",
+        "state": {
+          "time_slot_idx": 8,
+          "current_stop": "ENCG",
+          "students_waiting": 10,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 8,
+        "next_state": {
+          "time_slot_idx": 9,
+          "current_stop": "RA",
+          "students_waiting": 15,
+          "weather": 0
+        }
+      },
+      {
+        "step": 9,
+        "time_slot": "12h30",
+        "state": {
+          "time_slot_idx": 9,
+          "current_stop": "RA",
+          "students_waiting": 16,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -18,
+        "next_state": {
+          "time_slot_idx": 10,
+          "current_stop": "RA",
+          "students_waiting": 17,
+          "weather": 1
+        }
+      },
+      {
+        "step": 10,
+        "time_slot": "13h00",
+        "state": {
+          "time_slot_idx": 10,
+          "current_stop": "RA",
+          "students_waiting": 29,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 19,
+        "next_state": {
+          "time_slot_idx": 11,
+          "current_stop": "RB",
+          "students_waiting": 29,
+          "weather": 0
+        }
+      },
+      {
+        "step": 11,
+        "time_slot": "13h30",
+        "state": {
+          "time_slot_idx": 11,
+          "current_stop": "RB",
+          "students_waiting": 39,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 29,
+        "next_state": {
+          "time_slot_idx": 12,
+          "current_stop": "GAR",
+          "students_waiting": 43,
+          "weather": 0
+        }
+      },
+      {
+        "step": 12,
+        "time_slot": "14h00",
+        "state": {
+          "time_slot_idx": 12,
+          "current_stop": "GAR",
+          "students_waiting": 12,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 6,
+        "next_state": {
+          "time_slot_idx": 13,
+          "current_stop": "CTR",
+          "students_waiting": 13,
+          "weather": 1
+        }
+      },
+      {
+        "step": 13,
+        "time_slot": "14h30",
+        "state": {
+          "time_slot_idx": 13,
+          "current_stop": "CTR",
+          "students_waiting": 17,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 11,
+        "next_state": {
+          "time_slot_idx": 14,
+          "current_stop": "FP",
+          "students_waiting": 17,
+          "weather": 1
+        }
+      },
+      {
+        "step": 14,
+        "time_slot": "15h00",
+        "state": {
+          "time_slot_idx": 14,
+          "current_stop": "FP",
+          "students_waiting": 27,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -29,
+        "next_state": {
+          "time_slot_idx": 15,
+          "current_stop": "FP",
+          "students_waiting": 27,
+          "weather": 0
+        }
+      },
+      {
+        "step": 15,
+        "time_slot": "15h30",
+        "state": {
+          "time_slot_idx": 15,
+          "current_stop": "FP",
+          "students_waiting": 35,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -37,
+        "next_state": {
+          "time_slot_idx": 16,
+          "current_stop": "RA",
+          "students_waiting": 37,
+          "weather": 1
+        }
+      }
+    ]
+  },
+  {
+    "trip_id": "TRIP_0002",
+    "date": "2026-03-24",
+    "shuttle_id": "NAV-01",
+    "episodes": [
+      {
+        "step": 0,
+        "time_slot": "08h00",
+        "state": {
+          "time_slot_idx": 0,
+          "current_stop": "RA",
+          "students_waiting": 20,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -22,
+        "next_state": {
+          "time_slot_idx": 1,
+          "current_stop": "FST",
+          "students_waiting": 15,
+          "weather": 0
+        }
+      },
+      {
+        "step": 1,
+        "time_slot": "08h30",
+        "state": {
+          "time_slot_idx": 1,
+          "current_stop": "FST",
+          "students_waiting": 6,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -8,
+        "next_state": {
+          "time_slot_idx": 2,
+          "current_stop": "FST",
+          "students_waiting": 2,
+          "weather": 0
+        }
+      },
+      {
+        "step": 2,
+        "time_slot": "09h00",
+        "state": {
+          "time_slot_idx": 2,
+          "current_stop": "FST",
+          "students_waiting": 9,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": -1,
+        "next_state": {
+          "time_slot_idx": 3,
+          "current_stop": "EST",
+          "students_waiting": 5,
+          "weather": 0
+        }
+      },
+      {
+        "step": 3,
+        "time_slot": "09h30",
+        "state": {
+          "time_slot_idx": 3,
+          "current_stop": "EST",
+          "students_waiting": 0,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": -7,
+        "next_state": {
+          "time_slot_idx": 4,
+          "current_stop": "ENCG",
+          "students_waiting": 4,
+          "weather": 0
+        }
+      },
+      {
+        "step": 4,
+        "time_slot": "10h00",
+        "state": {
+          "time_slot_idx": 4,
+          "current_stop": "ENCG",
+          "students_waiting": 40,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 38,
+        "next_state": {
+          "time_slot_idx": 5,
+          "current_stop": "RA",
+          "students_waiting": 45,
+          "weather": 1
+        }
+      },
+      {
+        "step": 5,
+        "time_slot": "10h30",
+        "state": {
+          "time_slot_idx": 5,
+          "current_stop": "RA",
+          "students_waiting": 6,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -8,
+        "next_state": {
+          "time_slot_idx": 6,
+          "current_stop": "RA",
+          "students_waiting": 1,
+          "weather": 0
+        }
+      },
+      {
+        "step": 6,
+        "time_slot": "11h00",
+        "state": {
+          "time_slot_idx": 6,
+          "current_stop": "RA",
+          "students_waiting": 5,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 3,
+        "next_state": {
+          "time_slot_idx": 7,
+          "current_stop": "RB",
+          "students_waiting": 1,
+          "weather": 0
+        }
+      },
+      {
+        "step": 7,
+        "time_slot": "11h30",
+        "state": {
+          "time_slot_idx": 7,
+          "current_stop": "RB",
+          "students_waiting": 14,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 4,
+        "next_state": {
+          "time_slot_idx": 8,
+          "current_stop": "GAR",
+          "students_waiting": 9,
+          "weather": 0
+        }
+      },
+      {
+        "step": 8,
+        "time_slot": "12h00",
+        "state": {
+          "time_slot_idx": 8,
+          "current_stop": "GAR",
+          "students_waiting": 40,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 38,
+        "next_state": {
+          "time_slot_idx": 9,
+          "current_stop": "CTR",
+          "students_waiting": 42,
+          "weather": 0
+        }
+      },
+      {
+        "step": 9,
+        "time_slot": "12h30",
+        "state": {
+          "time_slot_idx": 9,
+          "current_stop": "CTR",
+          "students_waiting": 31,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -33,
+        "next_state": {
+          "time_slot_idx": 10,
+          "current_stop": "CTR",
+          "students_waiting": 33,
+          "weather": 1
+        }
+      },
+      {
+        "step": 10,
+        "time_slot": "13h00",
+        "state": {
+          "time_slot_idx": 10,
+          "current_stop": "CTR",
+          "students_waiting": 37,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -39,
+        "next_state": {
+          "time_slot_idx": 11,
+          "current_stop": "CTR",
+          "students_waiting": 39,
+          "weather": 0
+        }
+      },
+      {
+        "step": 11,
+        "time_slot": "13h30",
+        "state": {
+          "time_slot_idx": 11,
+          "current_stop": "CTR",
+          "students_waiting": 5,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 3,
+        "next_state": {
+          "time_slot_idx": 12,
+          "current_stop": "FP",
+          "students_waiting": 3,
+          "weather": 1
+        }
+      },
+      {
+        "step": 12,
+        "time_slot": "14h00",
+        "state": {
+          "time_slot_idx": 12,
+          "current_stop": "FP",
+          "students_waiting": 34,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 24,
+        "next_state": {
+          "time_slot_idx": 13,
+          "current_stop": "FST",
+          "students_waiting": 30,
+          "weather": 0
+        }
+      },
+      {
+        "step": 13,
+        "time_slot": "14h30",
+        "state": {
+          "time_slot_idx": 13,
+          "current_stop": "FST",
+          "students_waiting": 20,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 18,
+        "next_state": {
+          "time_slot_idx": 14,
+          "current_stop": "EST",
+          "students_waiting": 17,
+          "weather": 1
+        }
+      },
+      {
+        "step": 14,
+        "time_slot": "15h00",
+        "state": {
+          "time_slot_idx": 14,
+          "current_stop": "EST",
+          "students_waiting": 37,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -39,
+        "next_state": {
+          "time_slot_idx": 15,
+          "current_stop": "EST",
+          "students_waiting": 41,
+          "weather": 1
+        }
+      },
+      {
+        "step": 15,
+        "time_slot": "15h30",
+        "state": {
+          "time_slot_idx": 15,
+          "current_stop": "EST",
+          "students_waiting": 18,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 10,
+        "next_state": {
+          "time_slot_idx": 16,
+          "current_stop": "ENCG",
+          "students_waiting": 19,
+          "weather": 1
+        }
+      }
+    ]
+  },
+  {
+    "trip_id": "TRIP_0003",
+    "date": "2026-04-11",
+    "shuttle_id": "NAV-03",
+    "episodes": [
+      {
+        "step": 0,
+        "time_slot": "08h00",
+        "state": {
+          "time_slot_idx": 0,
+          "current_stop": "GAR",
+          "students_waiting": 33,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -35,
+        "next_state": {
+          "time_slot_idx": 1,
+          "current_stop": "GAR",
+          "students_waiting": 38,
+          "weather": 1
+        }
+      },
+      {
+        "step": 1,
+        "time_slot": "08h30",
+        "state": {
+          "time_slot_idx": 1,
+          "current_stop": "GAR",
+          "students_waiting": 10,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 8,
+        "next_state": {
+          "time_slot_idx": 2,
+          "current_stop": "CTR",
+          "students_waiting": 5,
+          "weather": 0
+        }
+      },
+      {
+        "step": 2,
+        "time_slot": "09h00",
+        "state": {
+          "time_slot_idx": 2,
+          "current_stop": "CTR",
+          "students_waiting": 3,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": -5,
+        "next_state": {
+          "time_slot_idx": 3,
+          "current_stop": "FP",
+          "students_waiting": 0,
+          "weather": 1
+        }
+      },
+      {
+        "step": 3,
+        "time_slot": "09h30",
+        "state": {
+          "time_slot_idx": 3,
+          "current_stop": "FP",
+          "students_waiting": 5,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 3,
+        "next_state": {
+          "time_slot_idx": 4,
+          "current_stop": "FST",
+          "students_waiting": 9,
+          "weather": 1
+        }
+      },
+      {
+        "step": 4,
+        "time_slot": "10h00",
+        "state": {
+          "time_slot_idx": 4,
+          "current_stop": "FST",
+          "students_waiting": 38,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -40,
+        "next_state": {
+          "time_slot_idx": 5,
+          "current_stop": "FST",
+          "students_waiting": 42,
+          "weather": 1
+        }
+      },
+      {
+        "step": 5,
+        "time_slot": "10h30",
+        "state": {
+          "time_slot_idx": 5,
+          "current_stop": "FST",
+          "students_waiting": 20,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -22,
+        "next_state": {
+          "time_slot_idx": 6,
+          "current_stop": "FST",
+          "students_waiting": 20,
+          "weather": 1
+        }
+      },
+      {
+        "step": 6,
+        "time_slot": "11h00",
+        "state": {
+          "time_slot_idx": 6,
+          "current_stop": "FST",
+          "students_waiting": 19,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 9,
+        "next_state": {
+          "time_slot_idx": 7,
+          "current_stop": "EST",
+          "students_waiting": 19,
+          "weather": 0
+        }
+      },
+      {
+        "step": 7,
+        "time_slot": "11h30",
+        "state": {
+          "time_slot_idx": 7,
+          "current_stop": "EST",
+          "students_waiting": 10,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 8,
+        "next_state": {
+          "time_slot_idx": 8,
+          "current_stop": "ENCG",
+          "students_waiting": 10,
+          "weather": 1
+        }
+      },
+      {
+        "step": 8,
+        "time_slot": "12h00",
+        "state": {
+          "time_slot_idx": 8,
+          "current_stop": "ENCG",
+          "students_waiting": 29,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 19,
+        "next_state": {
+          "time_slot_idx": 9,
+          "current_stop": "RA",
+          "students_waiting": 30,
+          "weather": 1
+        }
+      },
+      {
+        "step": 9,
+        "time_slot": "12h30",
+        "state": {
+          "time_slot_idx": 9,
+          "current_stop": "RA",
+          "students_waiting": 28,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -30,
+        "next_state": {
+          "time_slot_idx": 10,
+          "current_stop": "CTR",
+          "students_waiting": 25,
+          "weather": 1
+        }
+      },
+      {
+        "step": 10,
+        "time_slot": "13h00",
+        "state": {
+          "time_slot_idx": 10,
+          "current_stop": "CTR",
+          "students_waiting": 1,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": -3,
+        "next_state": {
+          "time_slot_idx": 11,
+          "current_stop": "FP",
+          "students_waiting": 1,
+          "weather": 1
+        }
+      },
+      {
+        "step": 11,
+        "time_slot": "13h30",
+        "state": {
+          "time_slot_idx": 11,
+          "current_stop": "FP",
+          "students_waiting": 25,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -27,
+        "next_state": {
+          "time_slot_idx": 12,
+          "current_stop": "EST",
+          "students_waiting": 20,
+          "weather": 1
+        }
+      },
+      {
+        "step": 12,
+        "time_slot": "14h00",
+        "state": {
+          "time_slot_idx": 12,
+          "current_stop": "EST",
+          "students_waiting": 11,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -13,
+        "next_state": {
+          "time_slot_idx": 13,
+          "current_stop": "EST",
+          "students_waiting": 15,
+          "weather": 0
+        }
+      },
+      {
+        "step": 13,
+        "time_slot": "14h30",
+        "state": {
+          "time_slot_idx": 13,
+          "current_stop": "EST",
+          "students_waiting": 1,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": -3,
+        "next_state": {
+          "time_slot_idx": 14,
+          "current_stop": "ENCG",
+          "students_waiting": 3,
+          "weather": 0
+        }
+      },
+      {
+        "step": 14,
+        "time_slot": "15h00",
+        "state": {
+          "time_slot_idx": 14,
+          "current_stop": "ENCG",
+          "students_waiting": 12,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 6,
+        "next_state": {
+          "time_slot_idx": 15,
+          "current_stop": "RA",
+          "students_waiting": 14,
+          "weather": 1
+        }
+      },
+      {
+        "step": 15,
+        "time_slot": "15h30",
+        "state": {
+          "time_slot_idx": 15,
+          "current_stop": "RA",
+          "students_waiting": 35,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 33,
+        "next_state": {
+          "time_slot_idx": 16,
+          "current_stop": "RB",
+          "students_waiting": 33,
+          "weather": 0
+        }
+      }
+    ]
+  },
+  {
+    "trip_id": "TRIP_0004",
+    "date": "2026-03-31",
+    "shuttle_id": "NAV-05",
+    "episodes": [
+      {
+        "step": 0,
+        "time_slot": "08h00",
+        "state": {
+          "time_slot_idx": 0,
+          "current_stop": "RA",
+          "students_waiting": 27,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -29,
+        "next_state": {
+          "time_slot_idx": 1,
+          "current_stop": "RA",
+          "students_waiting": 24,
+          "weather": 1
+        }
+      },
+      {
+        "step": 1,
+        "time_slot": "08h30",
+        "state": {
+          "time_slot_idx": 1,
+          "current_stop": "RA",
+          "students_waiting": 22,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -24,
+        "next_state": {
+          "time_slot_idx": 2,
+          "current_stop": "FP",
+          "students_waiting": 18,
+          "weather": 1
+        }
+      },
+      {
+        "step": 2,
+        "time_slot": "09h00",
+        "state": {
+          "time_slot_idx": 2,
+          "current_stop": "FP",
+          "students_waiting": 38,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -40,
+        "next_state": {
+          "time_slot_idx": 3,
+          "current_stop": "FP",
+          "students_waiting": 35,
+          "weather": 0
+        }
+      },
+      {
+        "step": 3,
+        "time_slot": "09h30",
+        "state": {
+          "time_slot_idx": 3,
+          "current_stop": "FP",
+          "students_waiting": 31,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 27,
+        "next_state": {
+          "time_slot_idx": 4,
+          "current_stop": "FST",
+          "students_waiting": 32,
+          "weather": 1
+        }
+      },
+      {
+        "step": 4,
+        "time_slot": "10h00",
+        "state": {
+          "time_slot_idx": 4,
+          "current_stop": "FST",
+          "students_waiting": 19,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 9,
+        "next_state": {
+          "time_slot_idx": 5,
+          "current_stop": "EST",
+          "students_waiting": 19,
+          "weather": 1
+        }
+      },
+      {
+        "step": 5,
+        "time_slot": "10h30",
+        "state": {
+          "time_slot_idx": 5,
+          "current_stop": "EST",
+          "students_waiting": 27,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -29,
+        "next_state": {
+          "time_slot_idx": 6,
+          "current_stop": "EST",
+          "students_waiting": 31,
+          "weather": 0
+        }
+      },
+      {
+        "step": 6,
+        "time_slot": "11h00",
+        "state": {
+          "time_slot_idx": 6,
+          "current_stop": "EST",
+          "students_waiting": 21,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 17,
+        "next_state": {
+          "time_slot_idx": 7,
+          "current_stop": "ENCG",
+          "students_waiting": 18,
+          "weather": 1
+        }
+      },
+      {
+        "step": 7,
+        "time_slot": "11h30",
+        "state": {
+          "time_slot_idx": 7,
+          "current_stop": "ENCG",
+          "students_waiting": 30,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 28,
+        "next_state": {
+          "time_slot_idx": 8,
+          "current_stop": "RA",
+          "students_waiting": 25,
+          "weather": 1
+        }
+      },
+      {
+        "step": 8,
+        "time_slot": "12h00",
+        "state": {
+          "time_slot_idx": 8,
+          "current_stop": "RA",
+          "students_waiting": 15,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 13,
+        "next_state": {
+          "time_slot_idx": 9,
+          "current_stop": "RB",
+          "students_waiting": 15,
+          "weather": 0
+        }
+      },
+      {
+        "step": 9,
+        "time_slot": "12h30",
+        "state": {
+          "time_slot_idx": 9,
+          "current_stop": "RB",
+          "students_waiting": 40,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -42,
+        "next_state": {
+          "time_slot_idx": 10,
+          "current_stop": "RB",
+          "students_waiting": 39,
+          "weather": 1
+        }
+      },
+      {
+        "step": 10,
+        "time_slot": "13h00",
+        "state": {
+          "time_slot_idx": 10,
+          "current_stop": "RB",
+          "students_waiting": 21,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 17,
+        "next_state": {
+          "time_slot_idx": 11,
+          "current_stop": "GAR",
+          "students_waiting": 18,
+          "weather": 1
+        }
+      },
+      {
+        "step": 11,
+        "time_slot": "13h30",
+        "state": {
+          "time_slot_idx": 11,
+          "current_stop": "GAR",
+          "students_waiting": 36,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -38,
+        "next_state": {
+          "time_slot_idx": 12,
+          "current_stop": "GAR",
+          "students_waiting": 40,
+          "weather": 0
+        }
+      },
+      {
+        "step": 12,
+        "time_slot": "14h00",
+        "state": {
+          "time_slot_idx": 12,
+          "current_stop": "GAR",
+          "students_waiting": 15,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -17,
+        "next_state": {
+          "time_slot_idx": 13,
+          "current_stop": "GAR",
+          "students_waiting": 19,
+          "weather": 1
+        }
+      },
+      {
+        "step": 13,
+        "time_slot": "14h30",
+        "state": {
+          "time_slot_idx": 13,
+          "current_stop": "GAR",
+          "students_waiting": 32,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -34,
+        "next_state": {
+          "time_slot_idx": 14,
+          "current_stop": "RB",
+          "students_waiting": 33,
+          "weather": 0
+        }
+      },
+      {
+        "step": 14,
+        "time_slot": "15h00",
+        "state": {
+          "time_slot_idx": 14,
+          "current_stop": "RB",
+          "students_waiting": 5,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -7,
+        "next_state": {
+          "time_slot_idx": 15,
+          "current_stop": "RB",
+          "students_waiting": 7,
+          "weather": 1
+        }
+      },
+      {
+        "step": 15,
+        "time_slot": "15h30",
+        "state": {
+          "time_slot_idx": 15,
+          "current_stop": "RB",
+          "students_waiting": 24,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 14,
+        "next_state": {
+          "time_slot_idx": 16,
+          "current_stop": "GAR",
+          "students_waiting": 23,
+          "weather": 0
+        }
+      }
+    ]
+  },
+  {
+    "trip_id": "TRIP_0005",
+    "date": "2026-03-27",
+    "shuttle_id": "NAV-01",
+    "episodes": [
+      {
+        "step": 0,
+        "time_slot": "08h00",
+        "state": {
+          "time_slot_idx": 0,
+          "current_stop": "RA",
+          "students_waiting": 14,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 4,
+        "next_state": {
+          "time_slot_idx": 1,
+          "current_stop": "RB",
+          "students_waiting": 14,
+          "weather": 1
+        }
+      },
+      {
+        "step": 1,
+        "time_slot": "08h30",
+        "state": {
+          "time_slot_idx": 1,
+          "current_stop": "RB",
+          "students_waiting": 30,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -32,
+        "next_state": {
+          "time_slot_idx": 2,
+          "current_stop": "RB",
+          "students_waiting": 29,
+          "weather": 1
+        }
+      },
+      {
+        "step": 2,
+        "time_slot": "09h00",
+        "state": {
+          "time_slot_idx": 2,
+          "current_stop": "RB",
+          "students_waiting": 20,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 18,
+        "next_state": {
+          "time_slot_idx": 3,
+          "current_stop": "GAR",
+          "students_waiting": 25,
+          "weather": 0
+        }
+      },
+      {
+        "step": 3,
+        "time_slot": "09h30",
+        "state": {
+          "time_slot_idx": 3,
+          "current_stop": "GAR",
+          "students_waiting": 18,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -20,
+        "next_state": {
+          "time_slot_idx": 4,
+          "current_stop": "FST",
+          "students_waiting": 16,
+          "weather": 1
+        }
+      },
+      {
+        "step": 4,
+        "time_slot": "10h00",
+        "state": {
+          "time_slot_idx": 4,
+          "current_stop": "FST",
+          "students_waiting": 24,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 14,
+        "next_state": {
+          "time_slot_idx": 5,
+          "current_stop": "EST",
+          "students_waiting": 19,
+          "weather": 1
+        }
+      },
+      {
+        "step": 5,
+        "time_slot": "10h30",
+        "state": {
+          "time_slot_idx": 5,
+          "current_stop": "EST",
+          "students_waiting": 9,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": -1,
+        "next_state": {
+          "time_slot_idx": 6,
+          "current_stop": "ENCG",
+          "students_waiting": 4,
+          "weather": 0
+        }
+      },
+      {
+        "step": 6,
+        "time_slot": "11h00",
+        "state": {
+          "time_slot_idx": 6,
+          "current_stop": "ENCG",
+          "students_waiting": 26,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -28,
+        "next_state": {
+          "time_slot_idx": 7,
+          "current_stop": "ENCG",
+          "students_waiting": 26,
+          "weather": 1
+        }
+      },
+      {
+        "step": 7,
+        "time_slot": "11h30",
+        "state": {
+          "time_slot_idx": 7,
+          "current_stop": "ENCG",
+          "students_waiting": 9,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -11,
+        "next_state": {
+          "time_slot_idx": 8,
+          "current_stop": "ENCG",
+          "students_waiting": 14,
+          "weather": 1
+        }
+      },
+      {
+        "step": 8,
+        "time_slot": "12h00",
+        "state": {
+          "time_slot_idx": 8,
+          "current_stop": "ENCG",
+          "students_waiting": 38,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 30,
+        "next_state": {
+          "time_slot_idx": 9,
+          "current_stop": "RA",
+          "students_waiting": 38,
+          "weather": 0
+        }
+      },
+      {
+        "step": 9,
+        "time_slot": "12h30",
+        "state": {
+          "time_slot_idx": 9,
+          "current_stop": "RA",
+          "students_waiting": 17,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -19,
+        "next_state": {
+          "time_slot_idx": 10,
+          "current_stop": "CTR",
+          "students_waiting": 21,
+          "weather": 1
+        }
+      },
+      {
+        "step": 10,
+        "time_slot": "13h00",
+        "state": {
+          "time_slot_idx": 10,
+          "current_stop": "CTR",
+          "students_waiting": 37,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 31,
+        "next_state": {
+          "time_slot_idx": 11,
+          "current_stop": "FP",
+          "students_waiting": 37,
+          "weather": 0
+        }
+      },
+      {
+        "step": 11,
+        "time_slot": "13h30",
+        "state": {
+          "time_slot_idx": 11,
+          "current_stop": "FP",
+          "students_waiting": 20,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 18,
+        "next_state": {
+          "time_slot_idx": 12,
+          "current_stop": "FST",
+          "students_waiting": 20,
+          "weather": 0
+        }
+      },
+      {
+        "step": 12,
+        "time_slot": "14h00",
+        "state": {
+          "time_slot_idx": 12,
+          "current_stop": "FST",
+          "students_waiting": 24,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 14,
+        "next_state": {
+          "time_slot_idx": 13,
+          "current_stop": "EST",
+          "students_waiting": 29,
+          "weather": 1
+        }
+      },
+      {
+        "step": 13,
+        "time_slot": "14h30",
+        "state": {
+          "time_slot_idx": 13,
+          "current_stop": "EST",
+          "students_waiting": 25,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -27,
+        "next_state": {
+          "time_slot_idx": 14,
+          "current_stop": "EST",
+          "students_waiting": 25,
+          "weather": 0
+        }
+      },
+      {
+        "step": 14,
+        "time_slot": "15h00",
+        "state": {
+          "time_slot_idx": 14,
+          "current_stop": "EST",
+          "students_waiting": 20,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -22,
+        "next_state": {
+          "time_slot_idx": 15,
+          "current_stop": "EST",
+          "students_waiting": 23,
+          "weather": 0
+        }
+      },
+      {
+        "step": 15,
+        "time_slot": "15h30",
+        "state": {
+          "time_slot_idx": 15,
+          "current_stop": "EST",
+          "students_waiting": 8,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -10,
+        "next_state": {
+          "time_slot_idx": 16,
+          "current_stop": "EST",
+          "students_waiting": 4,
+          "weather": 0
+        }
+      }
+    ]
+  },
+  {
+    "trip_id": "TRIP_0006",
+    "date": "2026-03-20",
+    "shuttle_id": "NAV-02",
+    "episodes": [
+      {
+        "step": 0,
+        "time_slot": "08h00",
+        "state": {
+          "time_slot_idx": 0,
+          "current_stop": "RB",
+          "students_waiting": 10,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 8,
+        "next_state": {
+          "time_slot_idx": 1,
+          "current_stop": "GAR",
+          "students_waiting": 6,
+          "weather": 1
+        }
+      },
+      {
+        "step": 1,
+        "time_slot": "08h30",
+        "state": {
+          "time_slot_idx": 1,
+          "current_stop": "GAR",
+          "students_waiting": 5,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -7,
+        "next_state": {
+          "time_slot_idx": 2,
+          "current_stop": "RB",
+          "students_waiting": 5,
+          "weather": 0
+        }
+      },
+      {
+        "step": 2,
+        "time_slot": "09h00",
+        "state": {
+          "time_slot_idx": 2,
+          "current_stop": "RB",
+          "students_waiting": 34,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 24,
+        "next_state": {
+          "time_slot_idx": 3,
+          "current_stop": "GAR",
+          "students_waiting": 37,
+          "weather": 1
+        }
+      },
+      {
+        "step": 3,
+        "time_slot": "09h30",
+        "state": {
+          "time_slot_idx": 3,
+          "current_stop": "GAR",
+          "students_waiting": 25,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -27,
+        "next_state": {
+          "time_slot_idx": 4,
+          "current_stop": "GAR",
+          "students_waiting": 28,
+          "weather": 0
+        }
+      },
+      {
+        "step": 4,
+        "time_slot": "10h00",
+        "state": {
+          "time_slot_idx": 4,
+          "current_stop": "GAR",
+          "students_waiting": 28,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -30,
+        "next_state": {
+          "time_slot_idx": 5,
+          "current_stop": "GAR",
+          "students_waiting": 24,
+          "weather": 1
+        }
+      },
+      {
+        "step": 5,
+        "time_slot": "10h30",
+        "state": {
+          "time_slot_idx": 5,
+          "current_stop": "GAR",
+          "students_waiting": 3,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": -5,
+        "next_state": {
+          "time_slot_idx": 6,
+          "current_stop": "CTR",
+          "students_waiting": 0,
+          "weather": 0
+        }
+      },
+      {
+        "step": 6,
+        "time_slot": "11h00",
+        "state": {
+          "time_slot_idx": 6,
+          "current_stop": "CTR",
+          "students_waiting": 2,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": -4,
+        "next_state": {
+          "time_slot_idx": 7,
+          "current_stop": "FP",
+          "students_waiting": 0,
+          "weather": 0
+        }
+      },
+      {
+        "step": 7,
+        "time_slot": "11h30",
+        "state": {
+          "time_slot_idx": 7,
+          "current_stop": "FP",
+          "students_waiting": 32,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -34,
+        "next_state": {
+          "time_slot_idx": 8,
+          "current_stop": "EST",
+          "students_waiting": 32,
+          "weather": 1
+        }
+      },
+      {
+        "step": 8,
+        "time_slot": "12h00",
+        "state": {
+          "time_slot_idx": 8,
+          "current_stop": "EST",
+          "students_waiting": 25,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -27,
+        "next_state": {
+          "time_slot_idx": 9,
+          "current_stop": "EST",
+          "students_waiting": 28,
+          "weather": 1
+        }
+      },
+      {
+        "step": 9,
+        "time_slot": "12h30",
+        "state": {
+          "time_slot_idx": 9,
+          "current_stop": "EST",
+          "students_waiting": 26,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 22,
+        "next_state": {
+          "time_slot_idx": 10,
+          "current_stop": "ENCG",
+          "students_waiting": 21,
+          "weather": 0
+        }
+      },
+      {
+        "step": 10,
+        "time_slot": "13h00",
+        "state": {
+          "time_slot_idx": 10,
+          "current_stop": "ENCG",
+          "students_waiting": 13,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 5,
+        "next_state": {
+          "time_slot_idx": 11,
+          "current_stop": "RA",
+          "students_waiting": 17,
+          "weather": 1
+        }
+      },
+      {
+        "step": 11,
+        "time_slot": "13h30",
+        "state": {
+          "time_slot_idx": 11,
+          "current_stop": "RA",
+          "students_waiting": 5,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 3,
+        "next_state": {
+          "time_slot_idx": 12,
+          "current_stop": "RB",
+          "students_waiting": 8,
+          "weather": 0
+        }
+      },
+      {
+        "step": 12,
+        "time_slot": "14h00",
+        "state": {
+          "time_slot_idx": 12,
+          "current_stop": "RB",
+          "students_waiting": 9,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": -1,
+        "next_state": {
+          "time_slot_idx": 13,
+          "current_stop": "GAR",
+          "students_waiting": 14,
+          "weather": 1
+        }
+      },
+      {
+        "step": 13,
+        "time_slot": "14h30",
+        "state": {
+          "time_slot_idx": 13,
+          "current_stop": "GAR",
+          "students_waiting": 23,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 15,
+        "next_state": {
+          "time_slot_idx": 14,
+          "current_stop": "CTR",
+          "students_waiting": 20,
+          "weather": 0
+        }
+      },
+      {
+        "step": 14,
+        "time_slot": "15h00",
+        "state": {
+          "time_slot_idx": 14,
+          "current_stop": "CTR",
+          "students_waiting": 16,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -18,
+        "next_state": {
+          "time_slot_idx": 15,
+          "current_stop": "CTR",
+          "students_waiting": 14,
+          "weather": 1
+        }
+      },
+      {
+        "step": 15,
+        "time_slot": "15h30",
+        "state": {
+          "time_slot_idx": 15,
+          "current_stop": "CTR",
+          "students_waiting": 7,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -9,
+        "next_state": {
+          "time_slot_idx": 16,
+          "current_stop": "GAR",
+          "students_waiting": 9,
+          "weather": 0
+        }
+      }
+    ]
+  },
+  {
+    "trip_id": "TRIP_0007",
+    "date": "2026-03-30",
+    "shuttle_id": "NAV-05",
+    "episodes": [
+      {
+        "step": 0,
+        "time_slot": "08h00",
+        "state": {
+          "time_slot_idx": 0,
+          "current_stop": "RA",
+          "students_waiting": 13,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -15,
+        "next_state": {
+          "time_slot_idx": 1,
+          "current_stop": "GAR",
+          "students_waiting": 9,
+          "weather": 0
+        }
+      },
+      {
+        "step": 1,
+        "time_slot": "08h30",
+        "state": {
+          "time_slot_idx": 1,
+          "current_stop": "GAR",
+          "students_waiting": 6,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 2,
+        "next_state": {
+          "time_slot_idx": 2,
+          "current_stop": "CTR",
+          "students_waiting": 4,
+          "weather": 1
+        }
+      },
+      {
+        "step": 2,
+        "time_slot": "09h00",
+        "state": {
+          "time_slot_idx": 2,
+          "current_stop": "CTR",
+          "students_waiting": 13,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -15,
+        "next_state": {
+          "time_slot_idx": 3,
+          "current_stop": "CTR",
+          "students_waiting": 13,
+          "weather": 1
+        }
+      },
+      {
+        "step": 3,
+        "time_slot": "09h30",
+        "state": {
+          "time_slot_idx": 3,
+          "current_stop": "CTR",
+          "students_waiting": 40,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 38,
+        "next_state": {
+          "time_slot_idx": 4,
+          "current_stop": "FP",
+          "students_waiting": 44,
+          "weather": 1
+        }
+      },
+      {
+        "step": 4,
+        "time_slot": "10h00",
+        "state": {
+          "time_slot_idx": 4,
+          "current_stop": "FP",
+          "students_waiting": 1,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": -3,
+        "next_state": {
+          "time_slot_idx": 5,
+          "current_stop": "FST",
+          "students_waiting": 0,
+          "weather": 0
+        }
+      },
+      {
+        "step": 5,
+        "time_slot": "10h30",
+        "state": {
+          "time_slot_idx": 5,
+          "current_stop": "FST",
+          "students_waiting": 21,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -23,
+        "next_state": {
+          "time_slot_idx": 6,
+          "current_stop": "FST",
+          "students_waiting": 23,
+          "weather": 1
+        }
+      },
+      {
+        "step": 6,
+        "time_slot": "11h00",
+        "state": {
+          "time_slot_idx": 6,
+          "current_stop": "FST",
+          "students_waiting": 29,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -31,
+        "next_state": {
+          "time_slot_idx": 7,
+          "current_stop": "FST",
+          "students_waiting": 33,
+          "weather": 0
+        }
+      },
+      {
+        "step": 7,
+        "time_slot": "11h30",
+        "state": {
+          "time_slot_idx": 7,
+          "current_stop": "FST",
+          "students_waiting": 35,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -37,
+        "next_state": {
+          "time_slot_idx": 8,
+          "current_stop": "CTR",
+          "students_waiting": 40,
+          "weather": 0
+        }
+      },
+      {
+        "step": 8,
+        "time_slot": "12h00",
+        "state": {
+          "time_slot_idx": 8,
+          "current_stop": "CTR",
+          "students_waiting": 6,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 2,
+        "next_state": {
+          "time_slot_idx": 9,
+          "current_stop": "FP",
+          "students_waiting": 1,
+          "weather": 0
+        }
+      },
+      {
+        "step": 9,
+        "time_slot": "12h30",
+        "state": {
+          "time_slot_idx": 9,
+          "current_stop": "FP",
+          "students_waiting": 0,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -2,
+        "next_state": {
+          "time_slot_idx": 10,
+          "current_stop": "RA",
+          "students_waiting": 2,
+          "weather": 1
+        }
+      },
+      {
+        "step": 10,
+        "time_slot": "13h00",
+        "state": {
+          "time_slot_idx": 10,
+          "current_stop": "RA",
+          "students_waiting": 10,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -12,
+        "next_state": {
+          "time_slot_idx": 11,
+          "current_stop": "RA",
+          "students_waiting": 5,
+          "weather": 1
+        }
+      },
+      {
+        "step": 11,
+        "time_slot": "13h30",
+        "state": {
+          "time_slot_idx": 11,
+          "current_stop": "RA",
+          "students_waiting": 12,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 6,
+        "next_state": {
+          "time_slot_idx": 12,
+          "current_stop": "RB",
+          "students_waiting": 12,
+          "weather": 0
+        }
+      },
+      {
+        "step": 12,
+        "time_slot": "14h00",
+        "state": {
+          "time_slot_idx": 12,
+          "current_stop": "RB",
+          "students_waiting": 1,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": -3,
+        "next_state": {
+          "time_slot_idx": 13,
+          "current_stop": "GAR",
+          "students_waiting": 0,
+          "weather": 0
+        }
+      },
+      {
+        "step": 13,
+        "time_slot": "14h30",
+        "state": {
+          "time_slot_idx": 13,
+          "current_stop": "GAR",
+          "students_waiting": 16,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 12,
+        "next_state": {
+          "time_slot_idx": 14,
+          "current_stop": "CTR",
+          "students_waiting": 14,
+          "weather": 0
+        }
+      },
+      {
+        "step": 14,
+        "time_slot": "15h00",
+        "state": {
+          "time_slot_idx": 14,
+          "current_stop": "CTR",
+          "students_waiting": 30,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -32,
+        "next_state": {
+          "time_slot_idx": 15,
+          "current_stop": "FP",
+          "students_waiting": 25,
+          "weather": 0
+        }
+      },
+      {
+        "step": 15,
+        "time_slot": "15h30",
+        "state": {
+          "time_slot_idx": 15,
+          "current_stop": "FP",
+          "students_waiting": 15,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 13,
+        "next_state": {
+          "time_slot_idx": 16,
+          "current_stop": "FST",
+          "students_waiting": 19,
+          "weather": 1
+        }
+      }
+    ]
+  },
+  {
+    "trip_id": "TRIP_0008",
+    "date": "2026-03-24",
+    "shuttle_id": "NAV-01",
+    "episodes": [
+      {
+        "step": 0,
+        "time_slot": "08h00",
+        "state": {
+          "time_slot_idx": 0,
+          "current_stop": "RA",
+          "students_waiting": 30,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -32,
+        "next_state": {
+          "time_slot_idx": 1,
+          "current_stop": "RA",
+          "students_waiting": 27,
+          "weather": 0
+        }
+      },
+      {
+        "step": 1,
+        "time_slot": "08h30",
+        "state": {
+          "time_slot_idx": 1,
+          "current_stop": "RA",
+          "students_waiting": 24,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 14,
+        "next_state": {
+          "time_slot_idx": 2,
+          "current_stop": "RB",
+          "students_waiting": 19,
+          "weather": 1
+        }
+      },
+      {
+        "step": 2,
+        "time_slot": "09h00",
+        "state": {
+          "time_slot_idx": 2,
+          "current_stop": "RB",
+          "students_waiting": 29,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 19,
+        "next_state": {
+          "time_slot_idx": 3,
+          "current_stop": "GAR",
+          "students_waiting": 26,
+          "weather": 0
+        }
+      },
+      {
+        "step": 3,
+        "time_slot": "09h30",
+        "state": {
+          "time_slot_idx": 3,
+          "current_stop": "GAR",
+          "students_waiting": 2,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": -4,
+        "next_state": {
+          "time_slot_idx": 4,
+          "current_stop": "CTR",
+          "students_waiting": 1,
+          "weather": 1
+        }
+      },
+      {
+        "step": 4,
+        "time_slot": "10h00",
+        "state": {
+          "time_slot_idx": 4,
+          "current_stop": "CTR",
+          "students_waiting": 12,
+          "weather": 1
+        },
+        "action": 1,
+        "reward": -14,
+        "next_state": {
+          "time_slot_idx": 5,
+          "current_stop": "CTR",
+          "students_waiting": 7,
+          "weather": 1
+        }
+      },
+      {
+        "step": 5,
+        "time_slot": "10h30",
+        "state": {
+          "time_slot_idx": 5,
+          "current_stop": "CTR",
+          "students_waiting": 15,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -17,
+        "next_state": {
+          "time_slot_idx": 6,
+          "current_stop": "ENCG",
+          "students_waiting": 10,
+          "weather": 0
+        }
+      },
+      {
+        "step": 6,
+        "time_slot": "11h00",
+        "state": {
+          "time_slot_idx": 6,
+          "current_stop": "ENCG",
+          "students_waiting": 35,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -37,
+        "next_state": {
+          "time_slot_idx": 7,
+          "current_stop": "GAR",
+          "students_waiting": 33,
+          "weather": 0
+        }
+      },
+      {
+        "step": 7,
+        "time_slot": "11h30",
+        "state": {
+          "time_slot_idx": 7,
+          "current_stop": "GAR",
+          "students_waiting": 5,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 3,
+        "next_state": {
+          "time_slot_idx": 8,
+          "current_stop": "CTR",
+          "students_waiting": 7,
+          "weather": 1
+        }
+      },
+      {
+        "step": 8,
+        "time_slot": "12h00",
+        "state": {
+          "time_slot_idx": 8,
+          "current_stop": "CTR",
+          "students_waiting": 23,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 15,
+        "next_state": {
+          "time_slot_idx": 9,
+          "current_stop": "FP",
+          "students_waiting": 26,
+          "weather": 0
+        }
+      },
+      {
+        "step": 9,
+        "time_slot": "12h30",
+        "state": {
+          "time_slot_idx": 9,
+          "current_stop": "FP",
+          "students_waiting": 40,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 38,
+        "next_state": {
+          "time_slot_idx": 10,
+          "current_stop": "FST",
+          "students_waiting": 41,
+          "weather": 0
+        }
+      },
+      {
+        "step": 10,
+        "time_slot": "13h00",
+        "state": {
+          "time_slot_idx": 10,
+          "current_stop": "FST",
+          "students_waiting": 23,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 15,
+        "next_state": {
+          "time_slot_idx": 11,
+          "current_stop": "EST",
+          "students_waiting": 23,
+          "weather": 1
+        }
+      },
+      {
+        "step": 11,
+        "time_slot": "13h30",
+        "state": {
+          "time_slot_idx": 11,
+          "current_stop": "EST",
+          "students_waiting": 31,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 27,
+        "next_state": {
+          "time_slot_idx": 12,
+          "current_stop": "ENCG",
+          "students_waiting": 31,
+          "weather": 1
+        }
+      },
+      {
+        "step": 12,
+        "time_slot": "14h00",
+        "state": {
+          "time_slot_idx": 12,
+          "current_stop": "ENCG",
+          "students_waiting": 16,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 12,
+        "next_state": {
+          "time_slot_idx": 13,
+          "current_stop": "RA",
+          "students_waiting": 16,
+          "weather": 1
+        }
+      },
+      {
+        "step": 13,
+        "time_slot": "14h30",
+        "state": {
+          "time_slot_idx": 13,
+          "current_stop": "RA",
+          "students_waiting": 28,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -30,
+        "next_state": {
+          "time_slot_idx": 14,
+          "current_stop": "RA",
+          "students_waiting": 23,
+          "weather": 1
+        }
+      },
+      {
+        "step": 14,
+        "time_slot": "15h00",
+        "state": {
+          "time_slot_idx": 14,
+          "current_stop": "RA",
+          "students_waiting": 40,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 38,
+        "next_state": {
+          "time_slot_idx": 15,
+          "current_stop": "RB",
+          "students_waiting": 44,
+          "weather": 1
+        }
+      },
+      {
+        "step": 15,
+        "time_slot": "15h30",
+        "state": {
+          "time_slot_idx": 15,
+          "current_stop": "RB",
+          "students_waiting": 10,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 8,
+        "next_state": {
+          "time_slot_idx": 16,
+          "current_stop": "GAR",
+          "students_waiting": 8,
+          "weather": 1
+        }
+      }
+    ]
+  },
+  {
+    "trip_id": "TRIP_0009",
+    "date": "2026-03-18",
+    "shuttle_id": "NAV-04",
+    "episodes": [
+      {
+        "step": 0,
+        "time_slot": "08h00",
+        "state": {
+          "time_slot_idx": 0,
+          "current_stop": "CTR",
+          "students_waiting": 33,
+          "weather": 0
+        },
+        "action": 2,
+        "reward": -35,
+        "next_state": {
+          "time_slot_idx": 1,
+          "current_stop": "FP",
+          "students_waiting": 37,
+          "weather": 0
+        }
+      },
+      {
+        "step": 1,
+        "time_slot": "08h30",
+        "state": {
+          "time_slot_idx": 1,
+          "current_stop": "FP",
+          "students_waiting": 35,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 33,
+        "next_state": {
+          "time_slot_idx": 2,
+          "current_stop": "FST",
+          "students_waiting": 33,
+          "weather": 1
+        }
+      },
+      {
+        "step": 2,
+        "time_slot": "09h00",
+        "state": {
+          "time_slot_idx": 2,
+          "current_stop": "FST",
+          "students_waiting": 20,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": 18,
+        "next_state": {
+          "time_slot_idx": 3,
+          "current_stop": "EST",
+          "students_waiting": 23,
+          "weather": 1
+        }
+      },
+      {
+        "step": 3,
+        "time_slot": "09h30",
+        "state": {
+          "time_slot_idx": 3,
+          "current_stop": "EST",
+          "students_waiting": 25,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 23,
+        "next_state": {
+          "time_slot_idx": 4,
+          "current_stop": "ENCG",
+          "students_waiting": 29,
+          "weather": 1
+        }
+      },
+      {
+        "step": 4,
+        "time_slot": "10h00",
+        "state": {
+          "time_slot_idx": 4,
+          "current_stop": "ENCG",
+          "students_waiting": 6,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -8,
+        "next_state": {
+          "time_slot_idx": 5,
+          "current_stop": "ENCG",
+          "students_waiting": 11,
+          "weather": 1
+        }
+      },
+      {
+        "step": 5,
+        "time_slot": "10h30",
+        "state": {
+          "time_slot_idx": 5,
+          "current_stop": "ENCG",
+          "students_waiting": 12,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 6,
+        "next_state": {
+          "time_slot_idx": 6,
+          "current_stop": "RA",
+          "students_waiting": 15,
+          "weather": 0
+        }
+      },
+      {
+        "step": 6,
+        "time_slot": "11h00",
+        "state": {
+          "time_slot_idx": 6,
+          "current_stop": "RA",
+          "students_waiting": 4,
+          "weather": 1
+        },
+        "action": 0,
+        "reward": -6,
+        "next_state": {
+          "time_slot_idx": 7,
+          "current_stop": "RB",
+          "students_waiting": 2,
+          "weather": 1
+        }
+      },
+      {
+        "step": 7,
+        "time_slot": "11h30",
+        "state": {
+          "time_slot_idx": 7,
+          "current_stop": "RB",
+          "students_waiting": 13,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 5,
+        "next_state": {
+          "time_slot_idx": 8,
+          "current_stop": "GAR",
+          "students_waiting": 11,
+          "weather": 0
+        }
+      },
+      {
+        "step": 8,
+        "time_slot": "12h00",
+        "state": {
+          "time_slot_idx": 8,
+          "current_stop": "GAR",
+          "students_waiting": 18,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 10,
+        "next_state": {
+          "time_slot_idx": 9,
+          "current_stop": "CTR",
+          "students_waiting": 16,
+          "weather": 0
+        }
+      },
+      {
+        "step": 9,
+        "time_slot": "12h30",
+        "state": {
+          "time_slot_idx": 9,
+          "current_stop": "CTR",
+          "students_waiting": 4,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -6,
+        "next_state": {
+          "time_slot_idx": 10,
+          "current_stop": "CTR",
+          "students_waiting": 3,
+          "weather": 1
+        }
+      },
+      {
+        "step": 10,
+        "time_slot": "13h00",
+        "state": {
+          "time_slot_idx": 10,
+          "current_stop": "CTR",
+          "students_waiting": 22,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -24,
+        "next_state": {
+          "time_slot_idx": 11,
+          "current_stop": "GAR",
+          "students_waiting": 17,
+          "weather": 1
+        }
+      },
+      {
+        "step": 11,
+        "time_slot": "13h30",
+        "state": {
+          "time_slot_idx": 11,
+          "current_stop": "GAR",
+          "students_waiting": 23,
+          "weather": 0
+        },
+        "action": 0,
+        "reward": 15,
+        "next_state": {
+          "time_slot_idx": 12,
+          "current_stop": "CTR",
+          "students_waiting": 22,
+          "weather": 1
+        }
+      },
+      {
+        "step": 12,
+        "time_slot": "14h00",
+        "state": {
+          "time_slot_idx": 12,
+          "current_stop": "CTR",
+          "students_waiting": 30,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -32,
+        "next_state": {
+          "time_slot_idx": 13,
+          "current_stop": "CTR",
+          "students_waiting": 35,
+          "weather": 1
+        }
+      },
+      {
+        "step": 13,
+        "time_slot": "14h30",
+        "state": {
+          "time_slot_idx": 13,
+          "current_stop": "CTR",
+          "students_waiting": 20,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -22,
+        "next_state": {
+          "time_slot_idx": 14,
+          "current_stop": "CTR",
+          "students_waiting": 15,
+          "weather": 1
+        }
+      },
+      {
+        "step": 14,
+        "time_slot": "15h00",
+        "state": {
+          "time_slot_idx": 14,
+          "current_stop": "CTR",
+          "students_waiting": 24,
+          "weather": 0
+        },
+        "action": 1,
+        "reward": -26,
+        "next_state": {
+          "time_slot_idx": 15,
+          "current_stop": "CTR",
+          "students_waiting": 25,
+          "weather": 1
+        }
+      },
+      {
+        "step": 15,
+        "time_slot": "15h30",
+        "state": {
+          "time_slot_idx": 15,
+          "current_stop": "CTR",
+          "students_waiting": 1,
+          "weather": 1
+        },
+        "action": 2,
+        "reward": -3,
+        "next_state": {
+          "time_slot_idx": 16,
+          "current_stop": "CTR",
+          "students_waiting": 0,
+          "weather": 1
+        }
+      }
+    ]
+  }
+]
