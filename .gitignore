@@ -8,7 +8,7 @@ Thumbs.db
 
 # Environnement virtuel
 venv/
-env/
+.venv/
 .env
 
 # IDE
@@ -22,9 +22,7 @@ data/raw/
 data/processed/*.parquet
 !data/processed/.gitkeep
 
-# Modèles entraînés
-models/*.pth
-models/*.pkl
+# Modèles entraînés (gardés dans le repo pour reproductibilité)
 !models/.gitkeep
 
 # Logs d'entraînement
